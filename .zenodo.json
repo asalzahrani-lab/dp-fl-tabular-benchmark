@@ -2,7 +2,6 @@
   "title": "Revisiting Differentially Private Federated Learning for Tabular Data: A Matched-Accounting Benchmark of Boosting versus DP-SGD",
   "upload_type": "software",
   "access_right": "open",
-  "description": "Source code, experimental configurations, privacy-accounting parameters, and result logs for the matched-accounting benchmark comparing differentially private gradient boosting against DP-SGD for federated learning on tabular data. Both method families are calibrated with the same privacy accountant to identical (epsilon, delta) budgets.",
   "creators": [
     {
       "name": "Alzahrani, Ahmed",
@@ -18,5 +17,7 @@
     "DP-SGD",
     "privacy accounting",
     "benchmark"
-  ]
+  ],
+  "version": "1.1.0",
+  "description": "Source code, experimental configurations, privacy-accounting parameters, and result logs for the matched-accounting benchmark comparing differentially private gradient boosting against DP-SGD for federated learning on tabular data. Both method families are calibrated with the same privacy accountant to identical (epsilon, delta) budgets. Version 1.1.0 adds the major-revision analysis suite: the optimal-round-count (T*) theory simulation under varying delta and sampling rate q, the loss-threshold membership-inference experiment, the heterogeneity/participation/covariate-shift ablations, the runtime-memory-latency profiling, and a DP random-forest baseline under parallel composition, with all result logs and 300-DPI figures."
 }
