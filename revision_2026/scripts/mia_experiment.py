@@ -1,11 +1,11 @@
 """
-Membership-inference experiment (Reviewer 1 Comment 2; Reviewer 3 Comment 2).
+Membership-inference experiment (Section 5.5; Figure 4, Table 9).
 
 Empirically supports Lemma 1's security implication: OFF-PATH privatization
 (noise on the interpretation channel only) leaves the predictor unprotected,
 so attack success is invariant to the nominal budget eps; ON-PATH DP
 (noise on the prediction path) drives attack success toward chance as eps
-tightens. Also quantifies leakage for the three model classes (R3.2).
+tightens. Also quantifies leakage for the three model classes (Section 5.5).
 
 Attack: Yeom loss-threshold (membership score = -loss on the queried point);
 we report attack AUC and max advantage (TPR - FPR), mean +- SD over seeds.

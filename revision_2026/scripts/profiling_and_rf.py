@@ -1,7 +1,7 @@
 """
-(1) Runtime / memory / accounting-overhead profiling  (R2 C2; R3 C1)
-(2) Analytic synchronization-latency model            (R2 C3)
-(3) DP Random Forest baseline under matched accounting (R1 C4, partial)
+(1) Runtime / memory / accounting-overhead profiling  (Section 6.2)
+(2) Analytic synchronization-latency model            (Section 6.2, Table 12)
+(3) DP Random Forest baseline under matched accounting (Appendix B, Table B1)
 
 DP-RF design (disjoint-shard, parallel composition): records are split
 into T_rf disjoint shards; each shard trains one random-structure tree

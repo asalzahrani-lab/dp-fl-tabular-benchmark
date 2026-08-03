@@ -1,7 +1,8 @@
 """
-Heterogeneity ablations (Reviewer 1 Comment 5; Reviewer 3 Comment 3).
+Heterogeneity, participation, and covariate-shift ablations
+(Section 5.6; Figure 5, Table 10).
 
-Design note (important for the response letter). Under the paper's
+Design note. Under the paper's
 aggregation model -- full client participation, secure aggregation, and
 record-level Poisson sampling -- the per-round sufficient statistics are
 sums over a record-level Poisson sample of the POOLED data, so they are

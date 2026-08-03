@@ -95,7 +95,7 @@ def gen_synthetic(n: int, seed: int, d: int = 15, d_inf: int = 8,
                   concept_seed: int | None = None):
     """Nonlinear synthetic task of Table 4: d=15 features, 8 informative,
     positive rate ~= 0.30. `feature_shift` adds a covariate mean-shift
-    (heterogeneity ablation, R3 comment 3). The labeling concept (weights,
+    (heterogeneity ablation, Section 5.6). The labeling concept (weights,
     normalization, threshold) is drawn from `concept_seed` (defaults to
     `seed`), so covariate-shifted clients can share one global concept."""
     rng_c = np.random.default_rng(seed if concept_seed is None else concept_seed)

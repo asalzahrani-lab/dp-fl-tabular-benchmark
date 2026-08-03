@@ -1,6 +1,6 @@
 """
 Optimal boosting round count T* under varying (epsilon, delta, q).
-Numerical companion to Appendix A.4; addresses Reviewer 1, Comment 1.
+Numerical companion to Appendix A.4 (Figure A1, Table A1).
 
 Model:  AUC(T; eps, delta, q) = AUC0 - A exp(-T/tau) - c T (z(T)/q)^2
   z(T; eps, delta, q): per-round noise multiplier calibrated by bisection
