@@ -27,6 +27,7 @@ dp-fl-tabular-benchmark/
 |-- LICENSE                      # MIT license
 |-- requirements.txt             # Python dependencies
 |-- RELEASE_NOTES_v1.1.0.md      # Changelog for the archived release
+|-- harness/                     # Reference benchmark harness for the real corpora
 `-- revision_2026/               # Major-revision analysis suite (v1.1.0)
     |-- scripts/                 # Self-contained experiment scripts (NumPy/SciPy)
     |-- results/                 # Result logs (CSV/JSON) quoted in the revised manuscript
@@ -78,6 +79,28 @@ Shared reference implementations of all learners - with the exact leaf-statistic
 clipping, and noise semantics of Sections 3.4-3.5 of the paper - live in
 `revision_2026/scripts/dp_learners.py`. Adapter hooks for the real corpora are marked
 inside each experiment script.
+
+---
+
+## Benchmark harness (real corpora)
+
+`harness/` contains the reference implementation of the full benchmark
+protocol of Sections 3.4-3.5 and 4.1-4.3: loaders and preprocessing for
+Diabetes 130-US-Hospitals and CDC BRFSS (see `harness/data/README.md`
+for the required files), frozen client partitioning (genuine by-specialty
+federation for 130-US; Dirichlet for the simulated federations),
+PLD-calibrated noise with an RDP cross-check, symmetric per-budget
+tuning, and the Section 4.3 metric set with paired seed statistics.
+One JSON configuration per table / figure lives in `harness/configs/`.
+
+```bash
+# smoke test (no downloads):
+cd harness && python run_benchmark.py --config configs/synthetic_smoke.json --dataset synthetic
+# main benchmark (Tables 6-7 / Figure 2), after placing the data files:
+python run_benchmark.py --config configs/table6_7_main.json --dataset brfss
+```
+
+See `harness/README.md` for the complete guide.
 
 ---
 

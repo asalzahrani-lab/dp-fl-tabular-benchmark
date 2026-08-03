@@ -1,0 +1,116 @@
+{
+ "mode": "selected",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "eps_grid": [
+  2
+ ],
+ "models": {
+  "boosting": {
+   "depth": 5,
+   "lr": 0.4,
+   "q": 0.05,
+   "lam": 1.0,
+   "T_grid": [
+    25,
+    50,
+    75,
+    100,
+    150
+   ]
+  },
+  "logistic": {
+   "steps": 800,
+   "q": 0.02,
+   "C": 3.0,
+   "lr": 2.0
+  },
+  "mlp": {
+   "steps": 800,
+   "q": 0.02,
+   "C": 3.0,
+   "lr": 3.0,
+   "width": 16
+  }
+ },
+ "datasets": {
+  "synthetic": {
+   "n_total": 6000,
+   "partition": "dirichlet",
+   "K": 5,
+   "alpha": 0.5,
+   "T_selected": {
+    "0.5": 75,
+    "1": 75,
+    "2": 75,
+    "4": 75,
+    "8": 100
+   }
+  },
+  "diabetes130": {
+   "path": "data/diabetic_data.csv",
+   "partition": "specialty",
+   "specialty_min_count": 2000,
+   "min_cat_frac": 0.01,
+   "T_selected": {
+    "0.5": 25,
+    "1": 25,
+    "2": 75,
+    "4": 75,
+    "8": 150
+   }
+  },
+  "brfss": {
+   "path": "data/diabetes_012_health_indicators_BRFSS2015.csv",
+   "partition": "dirichlet",
+   "K": 5,
+   "alpha": 0.5,
+   "n_total": 60000,
+   "T_selected": {
+    "0.5": 25,
+    "1": 25,
+    "2": 50,
+    "4": 50,
+    "8": 50
+   }
+  }
+ },
+ "sweep": {
+  "boosting_T": [
+   50,
+   100,
+   150,
+   250,
+   400
+  ],
+  "mlp_steps": [
+   100,
+   200,
+   400,
+   800,
+   1200
+  ]
+ },
+ "out": "results_fig3.csv",
+ "note": "Run per T value by overriding T_selected / steps; see README."
+}
