@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite both the paper and this archived record."
+message: "If you use this software, please cite the published paper and the archived software record."
 type: software
 title: "Revisiting Differentially Private Federated Learning for Tabular Data: A Matched-Accounting Benchmark of Boosting versus DP-SGD"
 version: 1.2.0
@@ -18,3 +18,19 @@ keywords:
   - DP-SGD
   - privacy accounting
   - benchmark
+
+repository-code: "https://github.com/asalzahrani-lab/dp-fl-tabular-benchmark"
+url: "https://doi.org/10.5281/zenodo.21711522"
+preferred-citation:
+  type: article
+  authors:
+    - given-names: "Ahmed Saeed"
+      family-names: "Alzahrani"
+      orcid: "https://orcid.org/0000-0003-3261-4413"
+  title: "Revisiting Differentially Private Federated Learning for Tabular Data: A Matched-Accounting Benchmark of Boosting Versus DP-SGD"
+  journal: Electronics
+  year: 2026
+  volume: 15
+  issue: 16
+  # Published article number: 3597 (CFF 1.2.0 has no article-number field)
+  doi: "10.3390/electronics15163597"
