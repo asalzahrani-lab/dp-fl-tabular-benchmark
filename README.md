@@ -3,8 +3,7 @@
 This repository contains the analysis code, experimental configurations, privacy-accounting
 parameters, result logs, and figures accompanying the paper:
 
-> **Revisiting Differentially Private Federated Learning for Tabular Data: A Matched-Accounting
-> Benchmark of Boosting versus DP-SGD.** Under review at *Electronics* (MDPI).
+> Alzahrani, A. S. (2026). Revisiting Differentially Private Federated Learning for Tabular Data: A Matched-Accounting Benchmark of Boosting Versus DP-SGD. *Electronics*, 15(16), 3597. https://doi.org/10.3390/electronics15163597
 
 The study compares differentially private **federated gradient boosting**, a **DP-SGD
 multilayer perceptron**, **DP-SGD logistic regression**, and (in the revision) a
@@ -128,8 +127,14 @@ scripts and logged with every result file, so all reported guarantees are audita
 
 ## How to cite
 
-A machine-readable citation is provided in [`CITATION.cff`](CITATION.cff). Until the paper
-appears, please cite the archived software record:
+Please cite the published article and the archived software record when using this repository.
+A machine-readable citation is provided in [`CITATION.cff`](CITATION.cff).
+
+Published article: Alzahrani, A. S. (2026). Revisiting Differentially Private Federated Learning for Tabular Data: A Matched-Accounting Benchmark of Boosting Versus DP-SGD. *Electronics*, 15(16), 3597. https://doi.org/10.3390/electronics15163597
+
+Software archive referenced in the article: https://doi.org/10.5281/zenodo.21711522
+
+For the current repository software version (v1.2.0), use:
 
 ```bibtex
 @software{dp_fl_tabular_benchmark,
@@ -137,7 +142,7 @@ appears, please cite the archived software record:
   title   = {Revisiting Differentially Private Federated Learning for Tabular Data:
              A Matched-Accounting Benchmark of Boosting versus DP-SGD},
   year    = {2026},
-  version = {1.1.0}
+  version = {1.2.0}
 }
 ```
 
